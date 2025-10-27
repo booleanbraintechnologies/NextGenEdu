@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Gen Overseas Education - We Turn What If Into I Did It</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /*
+        Color Palette based on Poster:
+        Primary Dark Red/Maroon: #800000 (used for primary buttons/backgrounds)
+        Secondary Red/Pink: #cc6666 (used for accents/highlights)
+        Text Color: #333333 (Dark Gray/Black)
+        Background Color: #f8f9fa (Light Gray/White)
+        */
+
+        :root {
+            --primary-color: #800000; /* Dark Maroon */
+            --secondary-color: #cc6666; /* Accent Red */
+            --text-color: #333333;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+            padding-top: 56px; /* Adjust for fixed navbar height */
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            transition: background-color 0.3s ease-in-out;
+            border-bottom: 3px solid var(--secondary-color);
+        }
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary-color) !important;
+        }
+        .nav-link {
+            color: var(--primary-color) !important;
+            font-weight: 500;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+
+        /* Hero Section (Home) */
+        #home {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://dummyimage.com/1200x800/800000/fff&text=Overseas+Education+Background') no-repeat center center; /* Replace with your actual background image from the poster */
+            background-size: cover;
+            min-height: 85vh;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        #home h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+        #home p {
+            font-size: 1.7rem;
+            font-style: italic;
+            margin-top: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        .btn-primary-custom {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 10px 30px;
+            font-size: 1.2rem;
+            transition: background-color 0.3s;
+        }
+        .btn-primary-custom:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        .destination-badge {
+            background-color: var(--secondary-color);
+            border-radius: 50%;
+            padding: 20px;
+            font-size: 3rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        /* Section Headings */
+        .section-heading {
+            color: var(--primary-color);
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--secondary-color);
+            display: inline-block;
+        }
+
+        /* Services Cards */
+        .service-card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-top: 5px solid var(--secondary-color);
+        }
+        .service-card-title {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        .service-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Contact Section */
+        #contactus {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 60px 0;
+        }
+        #contactus a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        #contactus a:hover {
+            color: var(--white);
+        }
+        .footer-social-icon {
+            font-size: 1.5rem;
+            margin: 0 10px;
+            color: var(--white);
+            transition: color 0.3s;
+        }
+        .footer-social-icon:hover {
+            color: var(--secondary-color);
+        }
+
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Next Gen Education</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactus">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 text-lg-start text-center">
+                    <h1 class="display-3">Next Gen Overseas <br> Education</h1>
+                    <p class="lead">We Turn **What If** into **I Did It**</p>
+                    <a href="#services" class="btn btn-primary-custom btn-lg mt-3">Explore Our Services</a>
+                </div>
+                <div class="col-lg-4 text-center mt-5 mt-lg-0">
+                    <div class="destination-badge">
+                        30
+                        <div style="font-size: 1.2rem; font-weight: normal; margin-top: -10px;">STUDY <br> Destinations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-heading text-center">About Us</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <p class="lead">Next Gen Overseas Education is dedicated to making your dream of studying abroad a reality.</p>
+                    <p>We provide comprehensive, end-to-end guidance to students, ensuring a seamless transition from initial course selection to post-landing services.</p>
+                    <p>Our goal is to **empower the next generation** of global leaders by connecting them with the best educational opportunities in **30 study destinations** worldwide.</p>
+                    <a href="#contactus" class="btn btn-outline-dark mt-3">Get a Free Consultation</a>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <img src="https://dummyimage.com/600x400/cc6666/fff&text=About+Image" class="img-fluid shadow rounded" alt="Students studying abroad">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-heading text-center">Our Services</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-graduation-cap service-icon"></i>
+                        <h5 class="card-title service-card-title">College & Course Selection</h5>
+                        <p class="card-text">Personalized guidance to find the best-fit courses and institutions that match your career goals.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-file-alt service-icon"></i>
+                        <h5 class="card-title service-card-title">College Applications</h5>
+                        <p class="card-text">Expert assistance with documentation, statement of purpose (SOP), and submission process.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-passport service-icon"></i>
+                        <h5 class="card-title service-card-title">Study Visa Process</h5>
+                        <p class="card-text">Complete support and preparation for the study visa application and interview stages.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-plane-arrival service-icon"></i>
+                        <h5 class="card-title service-card-title">Post Landing Services</h5>
+                        <p class="card-text">Assistance with accommodation, airport pickup, and settling into your new overseas home.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-briefcase service-icon"></i>
+                        <h5 class="card-title service-card-title">Internship Support</h5>
+                        <p class="card-text">Guidance on finding relevant internships to enhance your professional profile while studying.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card p-4">
+                        <i class="fas fa-microphone-alt service-icon"></i>
+                        <h5 class="card-title service-card-title">Mock Interviews</h5>
+                        <p class="card-text">Practice sessions for visa and university interviews to build confidence and ensure success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="section-heading text-center">Gallery of Success</h2>
+            <p class="text-center mb-5">Highlights from our students' journeys in 30+ global destinations.</p>
+            <div class="row g-3">
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/800000/fff&text=UK+Campus" alt="Student in UK" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/cc6666/fff&text=Australian+Harbour" alt="Australian landmark" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/800000/fff&text=USA+Graduation" alt="Graduation ceremony" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/cc6666/fff&text=Student+Group" alt="Group of happy students" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/800000/fff&text=Canadian+City" alt="Canadian city view" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item overflow-hidden rounded shadow">
+                        <img src="https://dummyimage.com/600x400/cc6666/fff&text=European+University" alt="European university building" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contactus">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-12 mb-4">
+                    <h3 class="text-uppercase mb-3">Free Consultation</h3>
+                    <p class="lead">Start your journey to **30 Study Destinations** today!</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-phone-alt me-2"></i> Call Us</h5>
+                    <p class="fs-4">+91 9030555590</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-envelope me-2"></i> Email Us</h5>
+                    <p class="fs-4"><a href="mailto:nextgenoverseased@gmail.com">nextgenoverseased@gmail.com</a></p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-map-marker-alt me-2"></i> Location</h5>
+                    <p class="fs-4">Contact for Office Address</p>
+                </div>
+                <div class="col-12 mt-4">
+                    <a href="https://instagram.com" target="_blank" class="footer-social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="footer-social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="footer-social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="col-12 mt-3">
+                    <p class="text-white-50">&copy; 2025 Next Gen Overseas Education. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth Scrolling for all internal links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const targetId = this.getAttribute('href');
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+
+                    // Close the mobile navbar after clicking a link
+                    const navbarCollapse = document.getElementById('navbarResponsive');
+                    const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+                        toggle: false
+                    });
+                    if (navbarCollapse.classList.contains('show')) {
+                        bsCollapse.hide();
+                    }
+                });
+            });
+
+            // Optional: Change Navbar appearance on scroll (Sticky/Dynamic)
+            const mainNav = document.getElementById('mainNav');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    mainNav.classList.add('shadow');
+                } else {
+                    mainNav.classList.remove('shadow');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
